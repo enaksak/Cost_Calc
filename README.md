@@ -16,9 +16,9 @@ User-friendly command-line interface (CLI).
 
 
 Usage Example
-==============================
+
   Electrical Calculator
-==============================
+
 1. Energy & Cost Calculator
 2. Exit
 Choose an option: 1
